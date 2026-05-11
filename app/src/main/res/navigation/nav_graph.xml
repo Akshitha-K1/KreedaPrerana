@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.kreedaprerana.ui.LoginFragment"
+        android:label="Login">
+        <action
+            android:id="@+id/action_login_to_athleteList"
+            app:destination="@id/athleteListFragment"/>
+        <action
+            android:id="@+id/action_login_to_signup"
+            app:destination="@id/signUpFragment"/>
+        <action
+            android:id="@+id/action_login_to_forgot"
+            app:destination="@id/forgotPasswordFragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/signUpFragment"
+        android:name="com.example.kreedaprerana.ui.SignUpFragment"
+        android:label="Sign Up"/>
+
+    <fragment
+        android:id="@+id/forgotPasswordFragment"
+        android:name="com.example.kreedaprerana.ui.ForgotPasswordFragment"
+        android:label="Forgot Password"/>
+
+    <fragment
+        android:id="@+id/athleteListFragment"
+        android:name="com.example.kreedaprerana.ui.AthleteListFragment"
+        android:label="Athletes">
+        <action
+            android:id="@+id/action_list_to_profile"
+            app:destination="@id/athleteProfileFragment"/>
+        <action
+            android:id="@+id/action_list_to_timer"
+            app:destination="@id/timerFragment"/>
+        <action
+            android:id="@+id/action_list_to_leaderboard"
+            app:destination="@id/leaderboardFragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/athleteProfileFragment"
+        android:name="com.example.kreedaprerana.ui.AthleteProfileFragment"
+        android:label="Profile">
+        <argument
+            android:name="athleteId"
+            app:argType="integer"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/timerFragment"
+        android:name="com.example.kreedaprerana.ui.TimerFragment"
+        android:label="Timer"/>
+
+    <fragment
+        android:id="@+id/leaderboardFragment"
+        android:name="com.example.kreedaprerana.ui.LeaderboardFragment"
+        android:label="Leaderboard"/>
+
+</navigation>
